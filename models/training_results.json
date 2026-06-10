@@ -1,0 +1,53 @@
+{
+    "Logistic Regression": {
+        "Accuracy": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1 Score": 1.0,
+        "Training Time (s)": 0.11,
+        "Confusion Matrix": [
+            [
+                192,
+                0
+            ],
+            [
+                0,
+                208
+            ]
+        ]
+    },
+    "Multinomial Naive Bayes": {
+        "Accuracy": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1 Score": 1.0,
+        "Training Time (s)": 0.0,
+        "Confusion Matrix": [
+            [
+                192,
+                0
+            ],
+            [
+                0,
+                208
+            ]
+        ]
+    },
+    "Random Forest": {
+        "Accuracy": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1 Score": 1.0,
+        "Training Time (s)": 0.37,
+        "Confusion Matrix": [
+            [
+                192,
+                0
+            ],
+            [
+                0,
+                208
+            ]
+        ]
+    }
+}
